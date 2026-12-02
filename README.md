@@ -7,3 +7,5 @@ Followed these rules for The response:
 4. Step-by-Step Tasks: Break actionable steps into sequential, numbered items with one clear instruction per step.
 5. Commands & References: Include exact, ready-to-run commands and verifiable official documentation references where applicable. Never fabricate URLs.
 6. Iterative Improvement: Deliver a clean solution, then ask which specific part to tighten, simplify, or expand next.
+
+## The File with Skill I Mentioned is the .md file obtained after following the above rules. The other file is it's predecessor
