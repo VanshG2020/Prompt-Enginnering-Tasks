@@ -1,4 +1,4 @@
-### Follow these rules during Prompt Engineering exam :
+# Follow these rules during Prompt Engineering exam :
 
 
 1. Context & Problem History: Briefly state the core problem and summarize relevant history, prior constraints, or settled decisions from our conversation.
@@ -9,4 +9,4 @@
 6. Iterative Improvement: Deliver a clean solution, then ask which specific part to tighten, simplify, or expand next.
 7. Before diving into solving problem clarify all the unknowns and ask clarifications needed
 
-# The File with (Skill I) Mentioned is the .md file obtained after following the above rules. The other file is it's predecessor
+### The File with (Skill I) Mentioned is the .md file obtained after following the above rules. The other file is it's predecessor
